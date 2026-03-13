@@ -94,7 +94,7 @@ AI-Resume-Screening-System
 Clone the repository
 
 ```
-git clone https://github.com/yourusername/AI-Resume-Screening-System.git
+git clone https://github.com/yourusername/AI-Resume-Screening-System.git](https://github.com/adityapal0619/AI-Resume-Screening-System
 ```
 
 Move to project folder
